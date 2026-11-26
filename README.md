@@ -146,7 +146,7 @@ devcollab/
 ### Installation
 
 ```bash
-git clone https://github.com/ishivam0980/DevCollab.git
+git clone https://github.com/AtharvNamdeo/DevCollab.git
 cd devcollab
 npm install
 cp .env.example .env.local
@@ -187,8 +187,4 @@ See `.env.example` for detailed setup instructions.
 
 ---
 
-## Author
 
-**Shivam Srivastava**
-- GitHub: [ishivam0980](https://github.com/ishivam0980)
-- LinkedIn: [Shivam Srivastava](https://www.linkedin.com/in/shivam-srivastava-817b33331)
